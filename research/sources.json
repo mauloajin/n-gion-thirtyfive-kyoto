@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "N祇園35°｜ジャンルレス料理×鮨",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-23:00",
+      "月曜日の営業時間": "17:00-23:00",
+      "火曜日の営業時間": "17:00-23:00",
+      "水曜日の営業時間": "17:00-23:00",
+      "木曜日の営業時間": "17:00-23:00",
+      "金曜日の営業時間": "17:00-23:00",
+      "土曜日の営業時間": "17:00-23:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=2345425036543987700"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=2345425036543987700",
+    "https://restaurant.ikyu.com/147499",
+    "https://www.instagram.com/n_gion35/"
+  ],
+  "photoSource": {
+    "folder": "1jl8MLel_pdTYS9lRyee6t4oHK64CJh9K",
+    "hero": {
+      "driveId": "13SsrlYFueMQdFqq9n94YwiwPmSibkGIs",
+      "title": "FB824A07-2774-4DCF-AF8D-BF5A7C9DDEAB.jpeg",
+      "width": 1179,
+      "height": 1020
+    },
+    "detail": {
+      "driveId": "1EJT8DGXdjClzJHWiKXEUaa3syiqfx1Sm",
+      "title": "F719061A-3F5C-4F1F-B3B6-F3E4EB59385F.jpeg",
+      "width": 941,
+      "height": 1389
+    }
+  },
+  "omissions": [
+    "投稿は12:30〜23時/昼一般夜会員制、一休17〜24時21時以降アラカルト/完全会員制に向けて、情報相違。時間・会員条件は断定保留。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
